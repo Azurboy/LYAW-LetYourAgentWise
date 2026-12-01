@@ -8,4 +8,4 @@
 
 目前没有以思维为侧面归档的笔记。
 
-和判断有关的限制，写在相关笔记的「边界与反例」里，不因此单独再开一篇。例如 [Jev-Interaction](../entries/jev-interaction.md) 要求把项目报告的基准和作者自己承认的声学限度放在同一篇里读。
+和判断有关的限制，写在相关笔记的「边界与反例」里，不因此单独再开一篇。例如 [Jev-Interaction](../entries/jev-interaction.md) 要求把项目报告的基准和作者自己承认的声学限度放在同一篇里读。[Unlimited-SVG](../entries/unlimited-svg.md) 要求把「实时、细线坐标都保住了」和「还没有技术报告、没有评测表」放在同一篇里读。它的主侧面仍是工程。

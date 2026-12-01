@@ -6,4 +6,5 @@
 
 ## 条目
 
+- [Unlimited-SVG：把图像重绘成可编辑的 SVG](../entries/unlimited-svg.md) — `primary: engineering`。图像到 SVG 的拆法：2048 的图压成短视觉前缀，MoE 解码长标记；激活参数、实时和还原质量仍是项目声明。2026-12-01。
 - [Jev-Interaction：何时开口是可写的决策](../entries/jev-interaction.md) — `primary: engineering`。级联里的轮次控制面：自然语言决策、概率、策略，以及播放状态和评测旋钮的边界。2026-11-30。
