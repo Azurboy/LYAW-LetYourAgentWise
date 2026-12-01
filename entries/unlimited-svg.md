@@ -55,7 +55,7 @@ Unlimited-SVG，项目页上也叫 Unlimited SVG Works，是百度文心多模�
 
 **不要把 DeepSeek-OCR 的 OCR 数字挪过来。** 论文（arXiv:2510.18234）写的是光学压缩：DeepEncoder 约 380M，80M 的 SAM-base 加 300M 的 CLIP-large，中间用 16 倍卷积压缩；解码器是 3B MoE。推理时在 64 个路由专家里激活 6 个，另加 2 个共享专家，约 570M 激活参数。论文给出的原生分辨率是 512（64 token）、640（100）、1024（256）、1280（400）；1024×1024 的例子是 4096 个 patch 压成 256 个视觉 token。摘要里的精度是文档 OCR：压缩比小于 10 倍时 97%，约 20 倍时仍约 60%。这不是 SVG 还原。Unlimited-SVG 的 `language_config` 写着同一组专家数（64、6、2）。这只能说明配置长得像，不能把论文的 570M 或 OCR 精度记到它头上。`hidden_size` 1280、12 层是不是那颗 3B 解码器，两边都没有写明。Unlimited-SVG 的 2048、不切块，是它自己的推理设置。按论文的 16 倍压缩，2048 的图会落到 1024 个视觉 token，和卡片的说法在算术上一致；卡片没有另给这个模型的 token 计数或还原误差。激活约 0.5B 与论文的 570M 接近，仍是项目声明，不是这份笔记重算的结果。
 
-**点名的前沿模型不是一次 SVG 对照实验。** 模型卡把 GPT-6.2 Astra 和 Claude Fable 5.2 写成不想依赖的大型 API。项目页多写了 Gemini 4 Argon，并给了三条厂商发布作为参考文献（OpenAI，2026 年 11 月；Anthropic，2026 年 11 月；Google，2026 年 9 月）。OpenAI 的发布页《Introducing GPT-6.2 Astra and Sol》存在，页内也使用 Claude Fable 5.2 这个名字。这些名字可以当作 2026 年的公开模型称呼。Unlimited-SVG 没有在同一套图上给出和它们的 SVG 对比。
+**点名的前沿模型不是一次 SVG 对照实验。** 模型卡把 GPT-6.2 Astra 和 Claude Fable 5.2 写成不想依赖的大型 API。项目页多写了 Gemini 4 Argon，并给了三条厂商发布作为参考文献（OpenAI，2026 年 11 月；Anthropic，2026 年 11 月；Google，2026 年 9 月）。这次打开了 OpenAI 的《Introducing GPT-6.2 Astra and Sol》，页内也使用 Claude Fable 5.2 这个名字。没有打开 Anthropic 或 Google 的发布页。Unlimited-SVG 没有在同一套图上给出和它们的 SVG 对比。
 
 **展望不是能力。** 项目页后半写了三件尚未交付的事：把 SVG 合成当作通用视觉语言模型的预训练任务、用可渲染代码把理解和生成合成一件事、以及服务具身操作。读的时候停在已发布的权重和推理路径上。
 
